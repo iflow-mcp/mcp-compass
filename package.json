@@ -1,12 +1,11 @@
 {
-  "name": "@liuyoshio/mcp-compass",
+  "name": "@iflow-mcp/mcp-compass",
   "version": "1.0.7",
   "description": "MCP Discovery & Recommendation Service - Find the right MCP server for your needs",
   "main": "build/index.js",
   "type": "module",
   "bin": {
-    "mcp-compass": "./build/index.js",
-    "@liuyoshio/mcp-compass": "./build/index.js"
+    "mcp-compass": "./build/index.js"
   },
   "keywords": [
     "mcp",
@@ -19,7 +18,6 @@
   "license": "MIT",
   "packageManager": "pnpm@9.15.0",
   "dependencies": {
-    "@liuyoshio/mcp-compass": "^1.0.7",
     "@modelcontextprotocol/sdk": "^1.0.3",
     "zod": "^3.24.1"
   },
